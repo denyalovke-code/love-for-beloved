@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#210b19">
+<title>Для любимой 🌹</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100svh; overflow: hidden;
+  display: grid; place-items: center; text-align: center;
+  color: #fff4f7; font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(139,28,69,.55), transparent 48%),
+    radial-gradient(ellipse at 15% 85%, rgba(105,23,71,.35), transparent 40%),
+    linear-gradient(145deg,#09070d,#210b19 55%,#100812);
+}
+main { width: min(94vw, 760px); padding: 28px 14px; position: relative; z-index: 2; }
+.kicker { color: #ffc2d4; letter-spacing: .22em; text-transform: uppercase; font: 12px Arial,sans-serif; }
+h1 {
+  margin: 12px 0 8px; font-size: clamp(35px, 8vw, 68px); line-height: 1.08;
+  text-shadow: 0 0 18px #ff5b91, 0 0 45px rgba(255,73,137,.55);
+  animation: fadeUp 1.4s both;
+}
+.subtitle { margin: 12px auto 0; max-width: 550px; color: #ffd5e1; font-size: clamp(17px,3.8vw,23px); line-height: 1.5; animation: fadeUp 2s both; }
+.rose-scene { height: 330px; display: grid; place-items: center; perspective: 900px; margin: 8px auto 0; }
+.rose { position: relative; width: 230px; height: 300px; transform-style: preserve-3d; animation: float 5s ease-in-out infinite; }
+.stem {
+  position:absolute; width:9px; height:175px; left:111px; top:112px;
+  border-radius:100%; transform: rotate(4deg);
+  background: linear-gradient(90deg,#174323,#63a94c 48%,#1d542c);
+  box-shadow: 0 0 10px rgba(75,180,90,.25);
+}
+.leaf {
+  position:absolute; width:78px; height:35px; top:190px; left:48px;
+  border-radius: 100% 0 100% 0; transform: rotate(-24deg);
+  background: linear-gradient(135deg,#9bd66b,#286d37 75%);
+  box-shadow: inset -5px -5px 12px rgba(0,0,0,.25);
+}
+.leaf.right { left:111px; top:220px; transform: rotate(28deg) scaleX(-1); }
+.bloom {
+  position:absolute; width:180px; height:170px; left:25px; top:0;
+  transform-style:preserve-3d; transform: rotateX(-9deg);
+  filter: drop-shadow(0 13px 15px rgba(0,0,0,.35));
+}
+.petal {
+  position:absolute; left:55px; top:35px; width:72px; height:108px;
+  transform-origin:50% 88%; border-radius: 85% 15% 65% 35%;
+  background: radial-gradient(ellipse at 32% 24%,#ffd1df 0,#ff86ad 25%,#e82d68 62%,#8d123d 100%);
+  border:1px solid rgba(255,210,225,.24);
+  box-shadow: inset -8px -9px 16px rgba(91,0,35,.28), inset 5px 4px 12px rgba(255,255,255,.25);
+}
+.p1 { transform: rotateY(0deg) rotateZ(0deg) translateZ(12px); }
+.p2 { transform: rotateY(55deg) rotateZ(48deg) translateZ(8px); }
+.p3 { transform: rotateY(110deg) rotateZ(96deg) translateZ(8px); }
+.p4 { transform: rotateY(165deg) rotateZ(144deg) translateZ(8px); }
+.p5 { transform: rotateY(220deg) rotateZ(192deg) translateZ(8px); }
+.p6 { transform: rotateY(275deg) rotateZ(240deg) translateZ(8px); }
+.p7 { left:64px; top:48px; width:55px; height:77px; transform: rotateZ(38deg) translateZ(30px); background:linear-gradient(135deg,#ffb2ca,#e51e60 75%); }
+.p8 { left:70px; top:55px; width:43px; height:62px; transform: rotateZ(125deg) translateZ(38px); background:linear-gradient(135deg,#ffc6d8,#bd124d 80%); }
+.center {
+  position:absolute; left:83px; top:75px; width:31px; height:36px; z-index:5;
+  border-radius:50% 45% 55% 45%; transform:rotate(25deg) translateZ(48px);
+  background:radial-gradient(circle at 30% 25%,#ffb3cb,#d31251 75%);
+  box-shadow:0 0 15px rgba(255,80,140,.55);
+}
+.sparkle { position:fixed; color:#ffd2df; opacity:.7; animation: twinkle 3s ease-in-out infinite; pointer-events:none; }
+.s1 { left:12%; top:20%; font-size:22px; } .s2 { right:13%; top:27%; font-size:16px; animation-delay:1s; }
+.s3 { left:18%; bottom:19%; font-size:17px; animation-delay:1.7s; } .s4 { right:17%; bottom:16%; font-size:24px; animation-delay:.6s; }
+.foot { margin-top: 5px; color:#f8a9c1; font-size:25px; animation: pulse 1.8s infinite; }
+@keyframes float { 0%,100%{transform:translateY(4px) rotateY(-7deg)} 50%{transform:translateY(-9px) rotateY(7deg)} }
+@keyframes pulse { 50%{transform:scale(1.13)} }
+@keyframes twinkle { 0%,100%{opacity:.25; transform:scale(.8)} 50%{opacity:1; transform:scale(1.25)} }
+@keyframes fadeUp { from{opacity:0; transform:translateY(22px)} to{opacity:1; transform:translateY(0)} }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; } }
+</style>
+</head>
+<body>
+<span class="sparkle s1">✦</span><span class="sparkle s2">✧</span>
+<span class="sparkle s3">✧</span><span class="sparkle s4">✦</span>
+<main>
+  <div class="kicker">маленький сюрприз для тебя</div>
+  <div class="rose-scene" aria-label="Анимированная красная роза">
+    <div class="rose">
+      <div class="stem"></div><div class="leaf"></div><div class="leaf right"></div>
+      <div class="bloom">
+        <i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i>
+        <i class="petal p4"></i><i class="petal p5"></i><i class="petal p6"></i>
+        <i class="petal p7"></i><i class="petal p8"></i><i class="center"></i>
+      </div>
+    </div>
+  </div>
+  <h1>Я тебя очень-очень сильно люблю!</h1>
+  <p class="subtitle">Ты делаешь мой мир светлее. Пусть эта роза напомнит тебе, как сильно ты мне дорога. ❤️</p>
+  <div class="foot">♡</div>
+</main>
+</body>
+</html>
